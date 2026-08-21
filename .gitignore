@@ -1,0 +1,26 @@
+# Visual Studio build output
+bin/
+obj/
+
+# Visual Studio local settings
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# VS workspace cache and index files
+*.sqlite
+*.bin
+VSWorkspaceState.json
+
+# NuGet packages (restored automatically on build)
+packages/
+*.nupkg
+
+# Rider (JetBrains IDE)
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
